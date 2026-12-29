@@ -81,6 +81,10 @@ blender-cookbook/
 
 The examples workflow uses Python 3.12 to compile the generator and run source-contract tests. It does not launch Blender, render the scene, inspect the generated GLB in an engine, or validate materials, UVs, animation, scale, or visual quality. The documented generator deletes existing objects in its active scene; use the background command or a disposable project. A passing source test is not an asset-review result.
 
+## Coordinate reference systems and spatial semantics
+
+Not applicable to the documented scope: this repository provides creative-application workflows and asset-authoring patterns, not a geospatial data-processing contract. Any spatial coordinates embedded in a game or asset format require their own documented reference and axis conventions.
+
 ## Data provenance and licensing
 
 The first pattern creates a generated lantern asset without external art inputs. For future models, textures, HDRIs, fonts, and reference images, record source, license, attribution, and modifications. Do not commit proprietary assets or unlicensed reference material. Repository code is MIT-licensed; Blender and third-party assets retain their own terms.
@@ -106,3 +110,7 @@ Maintained independently by ZQM Labs. The source-contract workflow uses Python 3
 ## Contributing
 
 A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
