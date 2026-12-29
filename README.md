@@ -37,15 +37,6 @@ Game developers and artists building game-ready assets in Blender for real-time 
 - A game engine or web client that can load the exported asset formats
 - Synthetic reference art for the examples
 
-## Patterns
-
-| # | Example | Status | What it demonstrates |
-|---|---------|--------|----------------------|
-| 01 | `01-first-game-asset` | Implemented generator | Procedural low-poly lantern, named materials/components, and GLB export settings |
-| 02 | `02-scripting-pipeline` | Planned | Blender Python scripting: batch operations and asset preparation without manual repetition |
-| 03 | `03-materials-textures` | Planned | Materials and texture baking for real-time game rendering |
-| 04 | `04-render-export` | Planned | Rendering turntables and sprites, and exporting assets for engine and web delivery |
-
 ## Quickstart
 
 Requires Blender for generation and Python 3.12+ for source-contract tests:
@@ -57,6 +48,15 @@ python -m unittest discover -s tests -v
 ```
 
 The script deletes existing objects in its active scene, so use the background command or a disposable project. The automated tests do not launch Blender.
+
+## Examples / Patterns
+
+| # | Example | Status | What it demonstrates |
+|---|---------|--------|----------------------|
+| 01 | `01-first-game-asset` | Implemented generator | Procedural low-poly lantern, named materials/components, and GLB export settings |
+| 02 | `02-scripting-pipeline` | Planned | Blender Python scripting: batch operations and asset preparation without manual repetition |
+| 03 | `03-materials-textures` | Planned | Materials and texture baking for real-time game rendering |
+| 04 | `04-render-export` | Planned | Rendering turntables and sprites, and exporting assets for engine and web delivery |
 
 ## Repository layout
 
@@ -75,7 +75,6 @@ blender-cookbook/
 
 - First pattern pass: first game asset (01), then scripting pipeline (02)
 - Second pass: materials and textures (03) and render/export (04)
-
 
 ## Validation
 
