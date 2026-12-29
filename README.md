@@ -1,4 +1,4 @@
-# Blender Cookbook
+# Blender Cookbook — generate reproducible 3D assets for browser and engine games
 
 <!-- ZQM-START -->
 <!-- markdownlint-disable MD033 -->
@@ -13,7 +13,11 @@
 
 A **Blender cookbook** for game assets: modeling, scripting, materials, and render/export pipelines. Patterns are written for game developers preparing art in Blender for real-time games: low-poly models, baked textures, and exports that load cleanly in an engine or web client. It is intended for game developers and artists building game-ready assets. Validate each pattern against your own game, Blender version, and operating environment before adopting it.
 
-## Repository role and status
+## Purpose and scope
+
+A staged Blender cookbook for game-asset creation. The current first pattern generates one lantern GLB and has Python source-contract tests; the tests do not launch Blender or validate the rendered/exported asset. Patterns 02–04 remain planned.
+
+## Status
 
 **Status:** Active, public — first procedural asset generator implemented. Source-contract tests do not execute Blender; each generated asset still requires an engine-backed smoke test and visual review.
 
@@ -42,7 +46,7 @@ Game developers and artists building game-ready assets in Blender for real-time 
 | 03 | `03-materials-textures` | Planned | Materials and texture baking for real-time game rendering |
 | 04 | `04-render-export` | Planned | Rendering turntables and sprites, and exporting assets for engine and web delivery |
 
-## Quick start
+## Quickstart
 
 Requires Blender for generation and Python 3.12+ for source-contract tests:
 
@@ -71,6 +75,33 @@ blender-cookbook/
 
 - First pattern pass: first game asset (01), then scripting pipeline (02)
 - Second pass: materials and textures (03) and render/export (04)
+
+
+## Validation
+
+The examples workflow uses Python 3.12 to compile the generator and run source-contract tests. It does not launch Blender, render the scene, inspect the generated GLB in an engine, or validate materials, UVs, animation, scale, or visual quality. The documented generator deletes existing objects in its active scene; use the background command or a disposable project. A passing source test is not an asset-review result.
+
+## Data provenance and licensing
+
+The first pattern creates a generated lantern asset without external art inputs. For future models, textures, HDRIs, fonts, and reference images, record source, license, attribution, and modifications. Do not commit proprietary assets or unlicensed reference material. Repository code is MIT-licensed; Blender and third-party assets retain their own terms.
+
+## Performance and operational limits
+
+No Blender render-time, polygon-count, texture-memory, file-size, or target-device performance benchmark is established. The current pattern tests source contracts only. Profile exported assets in the intended engine and on representative hardware before claiming performance or production suitability.
+
+## Security
+
+The generator deletes objects in its active scene, so run it in a disposable project or controlled background session. Treat imported blend files, scripts, textures, and external references as untrusted; inspect them before opening or executing embedded scripts. Do not place secrets or private asset paths in project files or logs.
+
+## Relationships
+
+- **2D art source:** [Krita cookbook](https://github.com/ZQM-Labs/krita-cookbook) covers sprite/source-art patterns; it is a separate pipeline.
+- **Map authoring:** [Tiled cookbook](https://github.com/ZQM-Labs/tiled-cookbook) documents structured game maps; no automated Blender-to-Tiled flow is provided.
+- **Game runtime:** [Godot cookbook](https://github.com/ZQM-Labs/godot-cookbook) and [Phaser cookbook](https://github.com/ZQM-Labs/phaser-cookbook) document separate runtime targets; asset import must be verified per engine.
+
+## Maintenance
+
+Maintained independently by ZQM Labs. The source-contract workflow uses Python 3.12 and does not pin or launch a Blender executable. The first generator requires Blender on the operator's host. Recheck command-line arguments and export compatibility against the exact Blender and target-engine versions before adding patterns.
 
 ## Contributing
 
