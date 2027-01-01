@@ -49,6 +49,10 @@ python -m unittest discover -s tests -v
 
 The script deletes existing objects in its active scene, so use the background command or a disposable project. The automated tests do not launch Blender.
 
+## Guides
+
+- [GLB export and validation](docs/glb-export-and-validation.md) — scale, axes, and origin; materials and budgets; and the validation sequence from source tests to in-engine review.
+
 ## Examples / Patterns
 
 | # | Example | Status | What it demonstrates |
